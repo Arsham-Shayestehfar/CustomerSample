@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CustomerSamp.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+74b25a51e948e949c0c741666f8b15f3c0db0ce1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a5788bfdd5311d40be82fe1043a30cdc882b682d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CustomerSamp.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CustomerSamp.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

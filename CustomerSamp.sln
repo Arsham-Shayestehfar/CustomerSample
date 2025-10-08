@@ -11,6 +11,14 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastru
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerSamp.Infrastructure", "CustomerSamp.Infrastructure\CustomerSamp.Infrastructure.csproj", "{CA0979C0-68EC-40EC-95D8-85EDE923E106}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{03A28A79-3673-49FC-8E82-33C516D2CB6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerSamp.Application", "CustomerSamp.Application\CustomerSamp.Application.csproj", "{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{13ED0A47-7112-4F9D-8E16-8EF8B99CABA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CustomerSamp.Api", "CustomerSamp.Api\CustomerSamp.Api.csproj", "{E67F192E-F27D-4194-92F6-4E808A249402}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -25,6 +33,14 @@ Global
 		{CA0979C0-68EC-40EC-95D8-85EDE923E106}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CA0979C0-68EC-40EC-95D8-85EDE923E106}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CA0979C0-68EC-40EC-95D8-85EDE923E106}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E67F192E-F27D-4194-92F6-4E808A249402}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E67F192E-F27D-4194-92F6-4E808A249402}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E67F192E-F27D-4194-92F6-4E808A249402}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E67F192E-F27D-4194-92F6-4E808A249402}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -32,6 +48,8 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{6F441A8B-2784-4164-A6B0-4ABC89FD0116} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{CA0979C0-68EC-40EC-95D8-85EDE923E106} = {FD955663-DCD4-4669-9307-A647D7B6CB47}
+		{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66} = {03A28A79-3673-49FC-8E82-33C516D2CB6B}
+		{E67F192E-F27D-4194-92F6-4E808A249402} = {13ED0A47-7112-4F9D-8E16-8EF8B99CABA7}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D4DE6AAD-D2BD-4A74-8DAA-18CE63690809}

@@ -9,14 +9,18 @@ namespace CustomerSamp.Domain.ValueObjects
     public class Money
     {
         public decimal Value { get; }
-        public Money(decimal value)
+        private Money() { }
+
+        private Money(decimal value)
         {
-
-            if (value <= 1)
-                throw new ArgumentException();
-
             Value = value;
+        }
 
+        public static Money Create(decimal amount)
+        {
+            if (amount <= 0)
+                throw new ArgumentException("Amount must be greater than zero.");
+            return new Money(amount);
         }
 
         public static implicit operator decimal(Money money) => money.Value;
