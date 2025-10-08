@@ -1,0 +1,16 @@
+D:\lib\CustomerSamp\CustomerSamp.Application\bin\Debug\net8.0\CustomerSamp.Application.deps.json
+D:\lib\CustomerSamp\CustomerSamp.Application\bin\Debug\net8.0\CustomerSamp.Application.dll
+D:\lib\CustomerSamp\CustomerSamp.Application\bin\Debug\net8.0\CustomerSamp.Application.pdb
+D:\lib\CustomerSamp\CustomerSamp.Application\bin\Debug\net8.0\CustomerSamp.Domain.dll
+D:\lib\CustomerSamp\CustomerSamp.Application\bin\Debug\net8.0\CustomerSamp.Domain.pdb
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.csproj.AssemblyReference.cache
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.AssemblyInfoInputs.cache
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.AssemblyInfo.cs
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.csproj.CoreCompileInputs.cache
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.sourcelink.json
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\Customer.0411F29B.Up2Date
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.dll
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\refint\CustomerSamp.Application.dll
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\CustomerSamp.Application.pdb
+D:\lib\CustomerSamp\CustomerSamp.Application\obj\Debug\net8.0\ref\CustomerSamp.Application.dll

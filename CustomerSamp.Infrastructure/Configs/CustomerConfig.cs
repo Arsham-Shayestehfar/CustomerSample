@@ -15,9 +15,9 @@ namespace CustomerSamp.Infrastructure.Configs
     public class CustomerConfig : IEntityTypeConfiguration<Customer>
     {
         private ValueConverter NameConverter = new ValueConverter<Name, string>(x =>
-        x.Value, x => new Name(x));
+        x.Value, x =>  Name.Create (x));
         private ValueConverter AgeConverter = new ValueConverter<Age, int>(x =>
-        x.Value, x => new Age(x));
+        x.Value, x =>  Age.Create (x));
 
         public void Configure(EntityTypeBuilder<Customer> builder)
         {

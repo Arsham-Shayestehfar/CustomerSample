@@ -1,0 +1,12 @@
+D:\lib\CustomerSamp\CustomerSamp.Domain\bin\Debug\net8.0\CustomerSamp.Domain.deps.json
+D:\lib\CustomerSamp\CustomerSamp.Domain\bin\Debug\net8.0\CustomerSamp.Domain.dll
+D:\lib\CustomerSamp\CustomerSamp.Domain\bin\Debug\net8.0\CustomerSamp.Domain.pdb
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\CustomerSamp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\CustomerSamp.Domain.AssemblyInfoInputs.cache
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\CustomerSamp.Domain.AssemblyInfo.cs
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\CustomerSamp.Domain.csproj.CoreCompileInputs.cache
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\CustomerSamp.Domain.sourcelink.json
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\CustomerSamp.Domain.dll
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\refint\CustomerSamp.Domain.dll
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\CustomerSamp.Domain.pdb
+D:\lib\CustomerSamp\CustomerSamp.Domain\obj\Debug\net8.0\ref\CustomerSamp.Domain.dll

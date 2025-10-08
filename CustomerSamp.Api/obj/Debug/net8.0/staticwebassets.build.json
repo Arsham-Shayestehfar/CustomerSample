@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "Z+U4pJTrA8NYVejqBgqeelXSMBDcNANjFOi4wk/m3hM=",
+  "Source": "CustomerSamp.Api",
+  "BasePath": "_content/CustomerSamp.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -12,6 +12,12 @@ namespace CustomerSamp.Application.Customer.Commands.Handlers
     public class CreateCustomerCommandHandler : IRequestHandler<CreateCustomerCommand, Unit>
     {
         private readonly ICustomerRepository _repo;
+
+        public CreateCustomerCommandHandler(ICustomerRepository repo)
+        {
+            _repo = repo;
+        }
+
         public async Task<Unit> Handle(CreateCustomerCommand request, CancellationToken cancellationToken)
         {
             var name = Name.Create(request.Name);

@@ -1,7 +1,28 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\lib\\CustomerSamp\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}|CustomerSamp.Application\\CustomerSamp.Application.csproj|d:\\lib\\customersamp\\customersamp.application\\customer\\queries\\handler\\getcustomerordersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}|CustomerSamp.Application\\CustomerSamp.Application.csproj|solutionrelative:customersamp.application\\customer\\queries\\handler\\getcustomerordersqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}|CustomerSamp.Application\\CustomerSamp.Application.csproj|d:\\lib\\customersamp\\customersamp.application\\customer\\commands\\handlers\\createcustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}|CustomerSamp.Application\\CustomerSamp.Application.csproj|solutionrelative:customersamp.application\\customer\\commands\\handlers\\createcustomercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA0979C0-68EC-40EC-95D8-85EDE923E106}|CustomerSamp.Infrastructure\\CustomerSamp.Infrastructure.csproj|d:\\lib\\customersamp\\customersamp.infrastructure\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA0979C0-68EC-40EC-95D8-85EDE923E106}|CustomerSamp.Infrastructure\\CustomerSamp.Infrastructure.csproj|solutionrelative:customersamp.infrastructure\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E67F192E-F27D-4194-92F6-4E808A249402}|CustomerSamp.Api\\CustomerSamp.Api.csproj|d:\\lib\\customersamp\\customersamp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E67F192E-F27D-4194-92F6-4E808A249402}|CustomerSamp.Api\\CustomerSamp.Api.csproj|solutionrelative:customersamp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}|CustomerSamp.Application\\CustomerSamp.Application.csproj|d:\\lib\\customersamp\\customersamp.application\\customer\\iapplicationassemblymarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D114A9A1-D1B3-4B76-B6DA-D9C9AAC90D66}|CustomerSamp.Application\\CustomerSamp.Application.csproj|solutionrelative:customersamp.application\\customer\\iapplicationassemblymarker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +30,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,6 +43,71 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetCustomerOrdersQueryHandler.cs",
+              "DocumentMoniker": "D:\\lib\\CustomerSamp\\CustomerSamp.Application\\Customer\\Queries\\Handler\\GetCustomerOrdersQueryHandler.cs",
+              "RelativeDocumentMoniker": "CustomerSamp.Application\\Customer\\Queries\\Handler\\GetCustomerOrdersQueryHandler.cs",
+              "ToolTip": "D:\\lib\\CustomerSamp\\CustomerSamp.Application\\Customer\\Queries\\Handler\\GetCustomerOrdersQueryHandler.cs",
+              "RelativeToolTip": "CustomerSamp.Application\\Customer\\Queries\\Handler\\GetCustomerOrdersQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T22:57:53.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateCustomerCommandHandler.cs",
+              "DocumentMoniker": "D:\\lib\\CustomerSamp\\CustomerSamp.Application\\Customer\\Commands\\Handlers\\CreateCustomerCommandHandler.cs",
+              "RelativeDocumentMoniker": "CustomerSamp.Application\\Customer\\Commands\\Handlers\\CreateCustomerCommandHandler.cs",
+              "ToolTip": "D:\\lib\\CustomerSamp\\CustomerSamp.Application\\Customer\\Commands\\Handlers\\CreateCustomerCommandHandler.cs",
+              "RelativeToolTip": "CustomerSamp.Application\\Customer\\Commands\\Handlers\\CreateCustomerCommandHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAD4vw8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T22:53:08.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\lib\\CustomerSamp\\CustomerSamp.Infrastructure\\Repository\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "CustomerSamp.Infrastructure\\Repository\\CustomerRepository.cs",
+              "ToolTip": "D:\\lib\\CustomerSamp\\CustomerSamp.Infrastructure\\Repository\\CustomerRepository.cs",
+              "RelativeToolTip": "CustomerSamp.Infrastructure\\Repository\\CustomerRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T22:54:54.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IApplicationAssemblyMarker.cs",
+              "DocumentMoniker": "D:\\lib\\CustomerSamp\\CustomerSamp.Application\\Customer\\IApplicationAssemblyMarker.cs",
+              "RelativeDocumentMoniker": "CustomerSamp.Application\\Customer\\IApplicationAssemblyMarker.cs",
+              "ToolTip": "D:\\lib\\CustomerSamp\\CustomerSamp.Application\\Customer\\IApplicationAssemblyMarker.cs",
+              "RelativeToolTip": "CustomerSamp.Application\\Customer\\IApplicationAssemblyMarker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T22:49:01.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\lib\\CustomerSamp\\CustomerSamp.Api\\Program.cs",
+              "RelativeDocumentMoniker": "CustomerSamp.Api\\Program.cs",
+              "ToolTip": "D:\\lib\\CustomerSamp\\CustomerSamp.Api\\Program.cs",
+              "RelativeToolTip": "CustomerSamp.Api\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T22:42:40.815Z",
+              "EditorCaption": ""
             }
           ]
         }

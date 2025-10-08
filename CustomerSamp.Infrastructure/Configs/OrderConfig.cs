@@ -14,7 +14,7 @@ namespace CustomerSamp.Infrastructure.Configs
     public class OrderConfig : IEntityTypeConfiguration<Order>
     {
         private ValueConverter MoneyConverter = new ValueConverter<Money,decimal>(x=>
-        x.Value , x=> new Money(x));
+        x.Value , x=>  Money.Create(x));
         public void Configure(EntityTypeBuilder<Order> builder)
         {
             builder.HasKey(x => x.Id);
